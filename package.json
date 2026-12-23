@@ -22,7 +22,7 @@
     "@hono/zod-validator": "^0.9.1",
     "@vueuse/router": "^15.1.0",
     "fuzzy-tools": "^3.0.0",
-    "hono": "^4.13.23",
+    "hono": "^4.13.26",
     "vue": "^3.5.46",
     "vue-router": "^5.6.0",
     "zod": "^4.6.7"
