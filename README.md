@@ -1,3 +1,5 @@
+Use Node.js 24.15.0 or later in the 24.x series, or Node.js 26 or newer.
+
 ```txt
 pnpm install
 pnpm run db:migrate
@@ -27,7 +29,7 @@ const app = new Hono<{ Bindings: CloudflareBindings }>()
 
 ## Tests
 
-Use Node.js 24 or newer (the server feature tests use `node:sqlite`). All tests run with Vitest.
+All tests run with Vitest. The server feature tests use `node:sqlite`.
 After installing the project dependencies:
 
 ```sh
